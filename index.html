@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Pendaftaran Mahasiswa</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect"
+  href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+  href="https://fonts.gstatic.com"
+  crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <div class="top-header">
+
+      <div class="logo-box">
+
+        <div class="logo-icon">
+          <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <div>
+          <h1>Pendaftaran Mahasiswa Baru</h1>
+          <p>Sistem Input Data Modern</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- MENU AWAL -->
+
+    <div class="menu-awal" id="menuAwal">
+
+      <button
+      class="mulai-btn"
+      onclick="mulaiApp()">
+
+        <i class="fa-solid fa-play"></i>
+        Mulai
+
+      </button>
+
+    </div>
+
+    <!-- ACTION -->
+
+<div
+class="action-bar hidden"
+id="actionBar">
+
+  <div class="action-group">
+
+    <button
+    class="tambah-btn"
+    onclick="bukaPopup()">
+
+      <i class="fa-solid fa-user-plus"></i>
+      Daftarkan
+
+    </button>
+
+    <button
+    class="reset-table-btn"
+    onclick="resetTabel()">
+
+      <i class="fa-solid fa-trash"></i>
+      Reset Tabel
+
+    </button>
+
+  </div>
+
+</div>
+
+    <!-- TABLE -->
+
+    <div
+    class="card hidden"
+    id="tableCard">
+
+      <div class="title">
+
+        <i class="fa-solid fa-table"></i>
+
+        <h2>Data Pendaftaran</h2>
+
+      </div>
+
+      <div class="table-wrapper">
+
+        <table>
+
+          <thead>
+
+            <tr>
+
+              <th>Kode Pendaftaran</th>
+              <th>Nama Pendaftar</th>
+              <th>Tempat lahir</th>
+              <th>Jenis kelamin</th>
+              <th>Tanggal lahir</th>
+              <th>Pekerjaan Ortu</th>
+              <th>Tanggal tes</th>
+              <th>Bulan tes</th>
+              <th>Matematika</th>
+              <th>Bahasa Inggris</th>
+              <th>Pengetahuan Umum</th>
+              <th>Nilai Rata-Rata</th>
+              <th>Keterangan</th>
+
+            </tr>
+
+          </thead>
+
+          <tbody id="tableBody"></tbody>
+
+        </table>
+
+      </div>
+
+      <!-- JUMLAH -->
+
+      <div class="table-info">
+
+        <div class="info-item">
+
+          <span>JUMLAH PENDAFTAR</span>
+
+          <b id="jmlPendaftar">0</b>
+
+        </div>
+
+        <div class="info-item">
+
+          <span>
+            JUMLAH PESERTA LULUS
+          </span>
+
+          <b id="jmlLulus">0</b>
+
+        </div>
+
+        <div class="info-item">
+
+          <span>
+            JUMLAH PESERTA TIDAK LULUS
+          </span>
+
+          <b id="jmlTidakLulus">0</b>
+
+        </div>
+
+      </div>
+
+      <!-- KETERANGAN -->
+
+      <div class="keterangan-box">
+
+        <h3>
+          Keterangan Kode Pendaftaran
+        </h3>
+
+        <ul>
+
+          <li>
+            2 karakter awal untuk tempat tes dan gelombang
+          </li>
+
+          <li>A = Gedung A</li>
+
+          <li>B = Gedung B</li>
+
+          <li>V = Viktor</li>
+
+          <li>
+            1 karakter akhir = bulan tes
+          </li>
+
+          <li>
+            Contoh : A2-101-9
+          </li>
+
+          <li>
+            Ket-tes : Gedung A
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- POPUP -->
+
+  <div class="popup hidden" id="popup">
+
+    <div class="popup-box">
+
+      <div class="popup-header">
+
+        <h2>Input Pendaftaran</h2>
+
+        <button
+        class="close-btn"
+        onclick="tutupPopup()">
+
+          <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+      </div>
+
+      <!-- JUMLAH DATA -->
+
+      <div class="jumlah-box">
+
+        <label>Jumlah Input Data</label>
+
+        <div class="jumlah-action">
+
+          <input
+          type="number"
+          id="jumlahData"
+          min="1"
+          placeholder="Masukkan jumlah data">
+
+          <button onclick="buatForm()">
+            Buat Form
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- FORM DINAMIS -->
+
+      <form id="dynamicForm"></form>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+  
+<!-- FOOTER -->
+
+<footer>
+
+  @arief_studio 2026
+
+</footer>
+
+</body>
+</html>
